@@ -48,7 +48,7 @@ langchain-community==0.3.23
 langchain-core==0.3.59
 langchain-huggingface==0.1.2
 langchain-text-splitters==0.3.8
-langsmith==0.3.42
+langsmith==0.8.2
 llvmlite==0.44.0
 lxml==5.4.0
 lxml_html_clean==0.4.2
